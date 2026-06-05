@@ -106,8 +106,9 @@
   color: #fdfdfe;
   background-size: cover;
   position: relative;
-  box-shadow: 8px 8px #29728B40, -8px -8px #1F72AA75;
-  
+  box-shadow:
+    8px 8px #29728b40,
+    -8px -8px #1f72aa75;
 }
 #amarbayasgalant {
   width: 275px;
@@ -120,7 +121,9 @@
   color: #fdfdfe;
   background-size: cover;
   position: relative;
-  box-shadow: 8px 8px #29728B40, -8px -8px #1F72AA75;
+  box-shadow:
+    8px 8px #29728b40,
+    -8px -8px #1f72aa75;
 }
 #khuvsgul {
   width: 275px;
@@ -133,7 +136,9 @@
   color: #fdfdfe;
   background-size: cover;
   position: relative;
-  box-shadow: 8px 8px #29728B40, -8px -8px #1F72AA75;
+  box-shadow:
+    8px 8px #29728b40,
+    -8px -8px #1f72aa75;
 }
 #khorgiintogoo {
   width: 275px;
@@ -146,7 +151,9 @@
   color: #fdfdfe;
   background-size: cover;
   position: relative;
-  box-shadow: 8px 8px #29728B40, -8px -8px #1F72AA75;
+  box-shadow:
+    8px 8px #29728b40,
+    -8px -8px #1f72aa75;
 }
 
 .textlocation {
@@ -164,7 +171,6 @@
   border-radius: 40px;
   opacity: 0;
   z-index: 1;
-  
 }
 
 #terkhiintsagaan:hover .blackbox {
@@ -200,7 +206,6 @@
   background-size: cover;
   text-align: center;
   position: relative;
-  
 }
 
 #roadheadertext {
@@ -237,99 +242,96 @@
   padding-right: 32px;
   padding-left: 32px;
   border-radius: 120px;
-  background-color: #EEE9D9;
+  background-color: #eee9d9;
   display: flex;
   justify-content: space-between;
   border: 5px solid transparent;
 }
 
 .roadtext {
-    font-size: 24px;
-    font-weight: 500;
+  font-size: 24px;
+  font-weight: 500;
 }
 .sukh2 {
-    font-size: 12px;
-    color: #18181B;
-    font-weight: 400;
-    }
+  font-size: 12px;
+  color: #18181b;
+  font-weight: 400;
+}
 
 #selecter2 {
-    width: 513px;
-    height: 112px;
-    box-sizing: border-box;
-    padding-bottom: 30px;
-    padding-top: 30px;
-    padding-right: 32px;
-    padding-left: 32px;
-    border-radius: 120px;
-    background-color: #8bb8c1;
-    display: flex;
-    justify-content: space-between;
-    border: 5px solid transparent;
-    
+  width: 513px;
+  height: 112px;
+  box-sizing: border-box;
+  padding-bottom: 30px;
+  padding-top: 30px;
+  padding-right: 32px;
+  padding-left: 32px;
+  border-radius: 120px;
+  background-color: #8bb8c1;
+  display: flex;
+  justify-content: space-between;
+  border: 5px solid transparent;
 }
 #selecter3 {
-    width: 513px;
-    height: 112px;
-    box-sizing: border-box;
-    padding-bottom: 30px;
-    padding-top: 30px;
-    padding-right: 32px;
-    padding-left: 32px;
-    border-radius: 120px;
-    background-color: #aad8d7;
-    display: flex;
-    justify-content: space-between;
-    border: 5px solid transparent;
+  width: 513px;
+  height: 112px;
+  box-sizing: border-box;
+  padding-bottom: 30px;
+  padding-top: 30px;
+  padding-right: 32px;
+  padding-left: 32px;
+  border-radius: 120px;
+  background-color: #aad8d7;
+  display: flex;
+  justify-content: space-between;
+  border: 5px solid transparent;
 }
 #selecter4 {
-    width: 513px;
-    height: 112px;
-    box-sizing: border-box;
-    padding-bottom: 30px;
-    padding-top: 30px;
-    padding-right: 32px;
-    padding-left: 32px;
-    border-radius: 120px;
-    background-color: #8bc0bd;
-    display: flex;
-    justify-content: space-between;
-    background-size: cover;
-    border: 5px solid transparent;
+  width: 513px;
+  height: 112px;
+  box-sizing: border-box;
+  padding-bottom: 30px;
+  padding-top: 30px;
+  padding-right: 32px;
+  padding-left: 32px;
+  border-radius: 120px;
+  background-color: #8bc0bd;
+  display: flex;
+  justify-content: space-between;
+  background-size: cover;
+  border: 5px solid transparent;
 }
 
 #selecter5 {
-    width: 513px;
-    height: 112px;
-    box-sizing: border-box;
-    padding-bottom: 30px;
-    padding-top: 30px;
-    padding-right: 32px;
-    padding-left: 32px;
-    border-radius: 120px;
-    background-color: #97cce0;
-    display: flex;
-    justify-content: space-between;
-    background-size: cover;
-    border: 5px solid transparent;
+  width: 513px;
+  height: 112px;
+  box-sizing: border-box;
+  padding-bottom: 30px;
+  padding-top: 30px;
+  padding-right: 32px;
+  padding-left: 32px;
+  border-radius: 120px;
+  background-color: #97cce0;
+  display: flex;
+  justify-content: space-between;
+  background-size: cover;
+  border: 5px solid transparent;
 }
 #sukhback {
   width: 245px;
   height: 245px;
   background-image: url(./pictures/sukh.png);
   border-radius: 50%;
-  position: absolute  ;
+  position: absolute;
   top: 33%;
   right: 10%;
   background-size: cover;
   display: none;
-  
-
 }
-#selecter1:hover  #sukhback {
+#selecter1:hover #sukhback {
   display: flex;
 }
-#selecter1:hover{
+#selecter1:hover {
   border: 5px solid white;
 }
 
@@ -338,19 +340,16 @@
   height: 245px;
   background-image: url(./pictures/amar.png);
   border-radius: 50%;
-  position: absolute  ;
-      top: 22%;
-    right: 25%;
+  position: absolute;
+  top: 22%;
+  right: 25%;
   background-size: cover;
   display: none;
-  
-  
-
 }
-#selecter2:hover  #amarback {
+#selecter2:hover #amarback {
   display: flex;
 }
-#selecter2:hover{
+#selecter2:hover {
   border: 5px solid white;
 }
 #khorgoback {
@@ -358,17 +357,16 @@
   height: 245px;
   background-image: url(./pictures/khorgo.png);
   border-radius: 50%;
-  position: absolute  ;
-      top: 35%;
-    right: 33%;
+  position: absolute;
+  top: 35%;
+  right: 33%;
   background-size: cover;
   display: none;
-  
 }
-#selecter3:hover  #khorgoback {
+#selecter3:hover #khorgoback {
   display: flex;
 }
-#selecter3:hover{
+#selecter3:hover {
   border: 5px solid white;
 }
 
@@ -377,18 +375,16 @@
   height: 245px;
   background-image: url(./pictures/terkh.png);
   border-radius: 50%;
-  position: absolute  ;
-      top: 17%;
-    right: 36%;
+  position: absolute;
+  top: 17%;
+  right: 36%;
   background-size: cover;
   display: none;
-  
-  
 }
-#selecter4:hover  #terkhback {
+#selecter4:hover #terkhback {
   display: flex;
 }
-#selecter4:hover{
+#selecter4:hover {
   border: 5px solid white;
 }
 
@@ -397,24 +393,18 @@
   height: 245px;
   background-image: url(./pictures/khuvsgul.png);
   border-radius: 50%;
-  position: absolute  ;
-        top: 19%;
-    right: 26%;
+  position: absolute;
+  top: 19%;
+  right: 26%;
   background-size: cover;
   display: none;
-  
-
 }
-#selecter5:hover  #khuvsgulback {
+#selecter5:hover #khuvsgulback {
   display: flex;
 }
-#selecter5:hover{
+#selecter5:hover {
   border: 5px solid white;
 }
-
-
-
-
 
 /* Price */
 
@@ -426,77 +416,63 @@
   align-items: center;
   display: flex;
   flex-direction: column;
-  
-  
 }
 #priceheader {
-    width: 100%;
-    height: 85px;
-    display: flex;
-    background-size: cover;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    
-    
+  width: 100%;
+  height: 85px;
+  display: flex;
+  background-size: cover;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
 }
-#pricebody{
-    width: 1200px;
-    height: 527px;
-    display: flex;
-    
-    justify-items: center;
-    align-items: center;
-    align-content: center;
-    gap: 24px;
-    
+#pricebody {
+  width: 1200px;
+  height: 527px;
+  display: flex;
 
+  justify-items: center;
+  align-items: center;
+  align-content: center;
+  gap: 24px;
 }
-#big_container{
-    display: flex;
-    justify-content: center;
-    margin-top: 79px;
+#big_container {
+  display: flex;
+  justify-content: center;
+  margin-top: 79px;
 }
 
 /* PACKAGE */
 
 /* Header */
 .packageheader {
-    font-size: 18px;
-    font-weight: 500;
-    
-
+  font-size: 18px;
+  font-weight: 500;
 }
-#packageheader{
-    width: 384px;
-    height: 92px;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding-left: 24px;
-    padding-bottom: 24px;
-
-    
+#packageheader {
+  width: 384px;
+  height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-left: 24px;
+  padding-bottom: 24px;
 }
 
 /* Container */
 
-
-    
-
-
 #packbody {
-     width: 336px;
-    height: 290px;
-    
-    display: flex;
-    align-items: right;
-    justify-content: center;
-    flex-direction: column;
-    justify-content: space-evenly;
-    margin-left: 24px;
+  width: 336px;
+  height: 290px;
+
+  display: flex;
+  align-items: right;
+  justify-content: center;
+  flex-direction: column;
+  justify-content: space-evenly;
+  margin-left: 24px;
 }
-#footercontainer{
+#footercontainer {
   width: 100vw;
   height: 204px;
   display: flex;
@@ -506,12 +482,10 @@
 #footerbody {
   width: 1200px;
   height: 44px;
-  
+
   display: flex;
   justify-content: space-between;
   align-items: center;
-  
-  
 }
 .footback {
   width: 167px;
@@ -532,7 +506,44 @@
   justify-content: space-between;
 }
 
-#testtest{
-
+#testtest {
   background-color: red;
+}
+
+.budget-card {
+  width: 384px;
+  height: 527px;
+  border-radius: 40px;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.budget-card:hover {
+  box-shadow:
+    8px 8px #29728b40,
+    -8px -8px #1f72aa75;
+}
+
+.select-button {
+  width: 336px;
+  height: 48px;
+  border-radius: 24px;
+  background-color: #a4d1e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.select-button p {
+  font-size: 20px;
+  display: flex;
+  margin-left: 24px;
+}
+
+.budget-card:hover .select-button {
+  color: white;
+  background-color: black;
 }
